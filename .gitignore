@@ -1,0 +1,28 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Secrets & environment variables (NEVER commit API keys)
+.env
+.env.*
+*.key
+*.pem
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Temporary scratch outputs
+*.tmp
+*.bak
